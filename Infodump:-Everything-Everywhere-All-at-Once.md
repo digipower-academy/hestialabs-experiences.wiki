@@ -38,3 +38,8 @@ Then
 
 Most charts are available under components/chart/view/
 
+## Difference between individual and collective experiences
+
+* Data sent to server
+* Encrypted by public key (private key to person who created the bubble)
+* The experience is either the same as the individual experience or it is new graphs
